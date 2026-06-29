@@ -1,0 +1,5 @@
+flask==3.1.0
+twilio==9.4.5
+openai==1.82.0
+gunicorn==23.0.0
+python-dotenv==1.1.0
